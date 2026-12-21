@@ -9,3 +9,8 @@ DerivedData/
 *.pem
 *.key
 *.pfx
+__pycache__/
+*.py[cod]
+.venv/
+*.ipa
+*.xcarchive/
